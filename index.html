@@ -3,444 +3,83 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Invict@ | Ciencia Aplicada, Atlas 360° y Viandas Saludables</title>
-  <meta name="description" content="Entrenamiento científico, Atlas Biomecánico 360° (+188 ejercicios) y viandas semanales 100% libres de ultraprocesados en AMBA." />
+  <title>Invict@ | Entrenamiento Científico y Viandas Saludables</title>
   <style>
-    :root {
-      --bg-page: #F8FAFC;
-      --bg-card: #FFFFFF;
-      --text-main: #0F172A;
-      --text-muted: #475569;
-      --text-soft: #94A3B8;
-      --blue-start: #0284C7;
-      --blue-end: #00D2FF;
-      --lime-start: #84CC16;
-      --lime-end: #A3E635;
-      --border-light: #E2E8F0;
-    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.5}
+    a{text-decoration:none;color:inherit}
+    .nav{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid #E2E8F0;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;z-index:10}
+    .logo{display:flex;align-items:center;gap:9px;font-weight:900;font-size:1.25rem}
+    .logo-box{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+    .pill-lime{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A;font-weight:800;font-size:.82rem;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(132,204,22,.28)}
+    .wrap{max-width:1040px;margin:0 auto;padding:28px 20px}
+    .badge{display:inline-flex;align-items:center;gap:7px;background:#F0F9FF;border:1px solid #BAE6FD;color:#0369A1;font-size:.72rem;font-weight:800;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+    h1{font-size:2.1rem;font-weight:900;line-height:1.12;letter-spacing:-.03em;margin-bottom:14px}
+    .blue-txt{background:linear-gradient(135deg,#0284C7,#00D2FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .sub{color:#475569;font-size:.98rem;margin-bottom:22px;max-width:560px}
+    .btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+    .btn-blue{background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;font-weight:800;font-size:.92rem;padding:15px 24px;border-radius:18px;box-shadow:0 10px 24px -6px rgba(2,132,199,.4);flex:1 1 240px;text-align:center}
+    .btn-white{background:#fff;color:#0F172A;font-weight:800;font-size:.92rem;padding:15px 24px;border-radius:18px;border:1.5px solid #E2E8F0;flex:1 1 240px;text-align:center}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:16px}
+    .card{background:#fff;border-radius:26px;padding:22px;border:1px solid #E2E8F0;box-shadow:0 12px 30px -12px rgba(2,132,199,.1)}
+    .card h3{font-size:1.08rem;font-weight:800;margin:10px 0 6px}
+    .card p{font-size:.88rem;color:#475569}
+    .ico{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+    .ico.lime{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A}
+    .banner{margin-top:32px;background:linear-gradient(135deg,#0284C7,#00D2FF);border-radius:28px;padding:28px 22px;color:#fff;box-shadow:0 18px 36px -12px rgba(2,132,199,.38)}
+    .banner h2{font-size:1.65rem;font-weight:900;margin-bottom:8px}
+    .banner p{font-size:.9rem;opacity:.92;margin-bottom:18px}
+    .footer{border-top:1px solid #E2E8F0;background:#fff;padding:24px 20px;margin-top:36px;text-align:center;font-size:.78rem;color:#64748B}
+    .footer a{color:#0284C7;font-weight:700;margin:0 8px}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo"><div class="logo-box">I</div>Invict<span style="color:#0284C7">@</span></a>
+    <a href="https://wa.me." target="_blank" class="pill-lime">WhatsApp</a>
+  </header>
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <main class="wrap">
+    <div class="badge">● CIENCIA APLICADA · NUTRICIÓN REAL · AMBA</div>
+    <h1>No improvises.<br>Entrená y comé con <span class="blue-txt">precisión científica.</span></h1>
+    <p class="sub">Cálculo metabólico dinámico (Día de Entreno vs. Descanso), <strong>Atlas Biomecánico 360°</strong> con +188 ejercicios y viandas semanales 100% libres de ultraprocesados.</p>
 
-    html {
-      scroll-behavior: smooth;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
+    <div class="btns">
+      <a href="https://wa.me." target="_blank" class="btn-blue">📱 Probar App / Acceso Android</a>
+      <a href="https://wa.me." target="_blank" class="btn-white">🥗 Encargar Viandas Semanales</a>
+    </div>
 
-    body {
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-    }
+    <div class="grid">
+      <div class="card">
+        <div class="ico">🧬</div>
+        <h3>Metabolismo Dinámico</h3>
+        <p>Fórmulas Mifflin-St Jeor / Cunningham + gasto real por METs. Ajusta calorías y macros automáticamente entre días de carga y recuperación.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🎯</div>
+        <h3>Atlas Biomecánico +188</h3>
+        <p>Ejecución técnica por disciplina o segmento muscular, selector masculino/femenino, test de fatiga diaria (Hooper) y autorregulación RIR.</p>
+      </div>
+      <div class="card">
+        <div class="ico lime">🥗</div>
+        <h3>Viandas AMBA · Bernal Oeste</h3>
+        <p>5 packs calibrados (Déficit Estricto, Flexible, Mantenimiento, Hipertrofia y Rendimiento). 12 viandas semanales con ≥25g de proteína real.</p>
+      </div>
+    </div>
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+    <div class="banner">
+      <h2>Empezá hoy mismo con Invict@</h2>
+      <p>Accedé directo a la aplicación, reservá tu pack semanal de viandas en Zona Sur / AMBA o agendá tu entrevista de 15 min con un Coach.</p>
+      <a href="https://wa.me@." target="_blank" class="pill-lime" style="display:inline-block;padding:14px 24px;border-radius:16px">🚀 Hablar por WhatsApp Ahora</a>
+    </div>
+  </main>
 
-    /* HEADER MINIMALISTA FLOTANTE */
-    .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .nav-inner {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 1.25rem;
-      letter-spacing: -0.03em;
-    }
-
-    .brand-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 11px;
-      background: linear-gradient(135deg, var(--blue-start), var(--blue-end));
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1.05rem;
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
-    }
-
-    .brand span {
-      color: var(--blue-start);
-    }
-
-    .btn-pill-lime {
-      background: linear-gradient(135deg, var(--lime-start), var(--lime-end));
-      color: #0F172A;
-      font-weight: 800;
-      font-size: 0.82rem;
-      padding: 10px 18px;
-      border-radius: 999px;
-      box-shadow: 0 4px 14px rgba(132, 204, 22, 0.28);
-      transition: transform 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .btn-pill-lime:active {
-      transform: scale(0.97);
-    }
-
-    /* CONTENEDOR GENERAL */
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* HERO SECTION */
-    .hero {
-      padding: 36px 0 48px;
-      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    @media (min-width: 860px) {
-      .hero-grid {
-        grid-template-columns: 1.2fr 0.8fr;
-        padding: 24px 0;
-      }
-    }
-
-    .badge-top {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #F0F9FF;
-      border: 1px solid #BAE6FD;
-      color: #0369A1;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-
-    .dot-lime {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--lime-start);
-    }
-
-    .hero h1 {
-      font-size: 2.2rem;
-      font-weight: 900;
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      margin-bottom: 16px;
-    }
-
-    @media (min-width: 768px) {
-      .hero h1 {
-        font-size: 3.1rem;
-      }
-    }
-
-    .text-gradient-blue {
-      background: linear-gradient(135deg, var(--blue-start), var(--blue-end));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .hero p {
-      color: var(--text-muted);
-      font-size: 1rem;
-      margin-bottom: 24px;
-      max-width: 540px;
-    }
-
-    .cta-group {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    @media (min-width: 540px) {
-      .cta-group {
-        flex-direction: row;
-      }
-    }
-
-    .btn-primary-blue {
-      background: linear-gradient(135deg, var(--blue-start), var(--blue-end));
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 0.92rem;
-      padding: 15px 24px;
-      border-radius: 18px;
-      text-align: center;
-      box-shadow: 0 10px 24px -6px rgba(2, 132, 199, 0.4);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .btn-secondary-card {
-      background: #FFFFFF;
-      color: var(--text-main);
-      font-weight: 800;
-      font-size: 0.92rem;
-      padding: 15px 24px;
-      border-radius: 18px;
-      border: 1.5px solid var(--border-light);
-      text-align: center;
-      box-shadow: 0 6px 18px -6px rgba(15, 23, 42, 0.06);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .trust-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--text-soft);
-    }
-
-    /* BEVEL CARD ESTILO APP */
-    .bevel-card {
-      background: var(--bg-card);
-      border-radius: 26px;
-      padding: 22px;
-      border: 1px solid rgba(226, 232, 240, 0.95);
-      box-shadow: 0 14px 34px -12px rgba(2, 132, 199, 0.1), 0 4px 12px -4px rgba(15, 23, 42, 0.04);
-    }
-
-    .card-top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-    }
-
-    .pill-lime-sm {
-      background: linear-gradient(135deg, var(--lime-start), var(--lime-end));
-      color: #0F172A;
-      font-size: 0.68rem;
-      font-weight: 900;
-      padding: 5px 12px;
-      border-radius: 999px;
-      letter-spacing: 0.03em;
-    }
-
-    .pill-gender {
-      background: #F0F9FF;
-      color: var(--blue-start);
-      font-size: 0.75rem;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 10px;
-    }
-
-    .atlas-preview-box {
-      background: #FFFFFF;
-      border: 1px solid #F1F5F9;
-      border-radius: 20px;
-      padding: 28px 16px;
-      text-align: center;
-      margin-bottom: 14px;
-    }
-
-    .icon-360 {
-      width: 52px;
-      height: 52px;
-      margin: 0 auto 10px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, var(--blue-start), var(--blue-end));
-      color: #FFFFFF;
-      font-weight: 900;
-      font-size: 0.9rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 18px rgba(0, 210, 255, 0.3);
-    }
-
-    .atlas-preview-box h4 {
-      font-size: 0.88rem;
-      font-weight: 800;
-      margin-bottom: 3px;
-    }
-
-    .atlas-preview-box span {
-      font-size: 0.74rem;
-      color: var(--text-soft);
-      font-weight: 600;
-    }
-
-    .macros-mini-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .macro-box {
-      background: #F8FAFC;
-      border: 1px solid #F1F5F9;
-      border-radius: 16px;
-      padding: 12px;
-    }
-
-    .macro-box .label {
-      font-size: 0.65rem;
-      font-weight: 800;
-      color: var(--text-soft);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .macro-box .kcal {
-      font-size: 1rem;
-      font-weight: 900;
-      margin: 2px 0;
-    }
-
-    .macro-box .sub-blue {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--blue-start);
-    }
-
-    .macro-box .sub-lime {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #65A30D;
-    }
-
-    /* SECCIÓN PILARES */
-    .section {
-      padding: 44px 0;
-    }
-
-    .section-header {
-      text-align: center;
-      max-width: 620px;
-      margin: 0 auto 32px;
-    }
-
-    .section-header h2 {
-      font-size: 1.7rem;
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .section-header p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    .cards-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-    @media (min-width: 768px) {
-      .cards-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .pillar-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, var(--blue-start), var(--blue-end));
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      margin-bottom: 14px;
-    }
-
-    .pillar-icon.lime {
-      background: linear-gradient(135deg, var(--lime-start), var(--lime-end));
-      color: #0F172A;
-    }
-
-    .bevel-card h3 {
-      font-size: 1.1rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .bevel-card p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      line-height: 1.55;
-    }
-
-    /* HERO BANNER INFERIOR AZUL NEÓN */
-    .cta-banner {
-      background: linear-gradient(135deg, var(--blue-start) 0%, var(--blue-end) 100%);
-      border-radius: 30px;
-      padding: 32px 24px;
-      color: #FFFFFF;
-      box-shadow: 0 20px 40px -12px rgba(2, 132, 199, 0.35);
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-
-    @media (min-width: 768px) {
-      .cta-banner {
-        grid-template-columns: 1.3fr 0.7fr;
-        padding: 44px;
-      }
-    }
-
-    .banner-tag {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.2);
-      font-size: 0.7rem;
-      font-weight: 800;
-      padding: 5px 12px;
-      border-radius: 999px;
-      letter-spacing: 0.04em;
-      margin-bottom: 12px;
-    }
-
-    .cta-banner h2 {
-      font-size: 1.85rem;
-      font-weight: 900;
+  <footer class="footer">
+    <p>© 2026 Invict@ · Bernal Oeste, Buenos Aires, Argentina.</p>
+    <p style="margin-top:8px">
+      <a href="/privacidad.html">Política de Privacidad y Salud</a> ·
+      <a href="/privacidad.html#eliminacion-datos">Eliminación de Cuenta</a>
+    </p>
+  </footer>
+</body>
+</html>
