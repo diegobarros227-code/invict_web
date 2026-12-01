@@ -3,83 +3,130 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Invict@ | Entrenamiento Científico y Viandas Saludables</title>
+  <title>Invict@ Viandas | 12 Comidas Semanales Calibradas · AMBA</title>
   <style>
     *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.5}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.45;padding-bottom:76px}
     a{text-decoration:none;color:inherit}
-    .nav{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid #E2E8F0;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;z-index:10}
-    .logo{display:flex;align-items:center;gap:9px;font-weight:900;font-size:1.25rem}
-    .logo-box{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
-    .pill-lime{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A;font-weight:800;font-size:.82rem;padding:10px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(132,204,22,.28)}
-    .wrap{max-width:1040px;margin:0 auto;padding:28px 20px}
-    .badge{display:inline-flex;align-items:center;gap:7px;background:#F0F9FF;border:1px solid #BAE6FD;color:#0369A1;font-size:.72rem;font-weight:800;padding:6px 14px;border-radius:999px;margin-bottom:14px}
-    h1{font-size:2.1rem;font-weight:900;line-height:1.12;letter-spacing:-.03em;margin-bottom:14px}
+    .nav{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid #E2E8F0;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;z-index:20}
+    .logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.2rem}
+    .logo-box{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+    .pill-lime{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A;font-weight:800;font-size:.8rem;padding:9px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(132,204,22,.32)}
+    .wrap{max-width:980px;margin:0 auto;padding:22px 18px}
+    .urgency{display:inline-flex;align-items:center;gap:6px;background:#ECFCCB;border:1px solid #BEF264;color:#3F6212;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:999px;margin-bottom:12px}
+    h1{font-size:1.95rem;font-weight:900;line-height:1.12;letter-spacing:-.03em;margin-bottom:12px}
     .blue-txt{background:linear-gradient(135deg,#0284C7,#00D2FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-    .sub{color:#475569;font-size:.98rem;margin-bottom:22px;max-width:560px}
-    .btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
-    .btn-blue{background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;font-weight:800;font-size:.92rem;padding:15px 24px;border-radius:18px;box-shadow:0 10px 24px -6px rgba(2,132,199,.4);flex:1 1 240px;text-align:center}
-    .btn-white{background:#fff;color:#0F172A;font-weight:800;font-size:.92rem;padding:15px 24px;border-radius:18px;border:1.5px solid #E2E8F0;flex:1 1 240px;text-align:center}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:16px}
-    .card{background:#fff;border-radius:26px;padding:22px;border:1px solid #E2E8F0;box-shadow:0 12px 30px -12px rgba(2,132,199,.1)}
-    .card h3{font-size:1.08rem;font-weight:800;margin:10px 0 6px}
-    .card p{font-size:.88rem;color:#475569}
-    .ico{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
-    .ico.lime{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A}
-    .banner{margin-top:32px;background:linear-gradient(135deg,#0284C7,#00D2FF);border-radius:28px;padding:28px 22px;color:#fff;box-shadow:0 18px 36px -12px rgba(2,132,199,.38)}
-    .banner h2{font-size:1.65rem;font-weight:900;margin-bottom:8px}
-    .banner p{font-size:.9rem;opacity:.92;margin-bottom:18px}
-    .footer{border-top:1px solid #E2E8F0;background:#fff;padding:24px 20px;margin-top:36px;text-align:center;font-size:.78rem;color:#64748B}
-    .footer a{color:#0284C7;font-weight:700;margin:0 8px}
+    .sub{color:#475569;font-size:.95rem;margin-bottom:18px;max-width:560px}
+    .cta-main{display:block;width:100%;max-width:440px;background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A;font-weight:900;font-size:.96rem;padding:16px 22px;border-radius:18px;text-align:center;box-shadow:0 10px 24px -6px rgba(132,204,22,.45);margin-bottom:12px}
+    .micro-proof{font-size:.75rem;font-weight:700;color:#64748B;display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+    .sec-title{font-size:1.35rem;font-weight:900;margin-bottom:4px;letter-spacing:-.02em}
+    .sec-sub{font-size:.86rem;color:#64748B;margin-bottom:16px}
+    .packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-bottom:28px}
+    .pack{background:#fff;border-radius:24px;padding:18px;border:1.5px solid #E2E8F0;box-shadow:0 10px 26px -12px rgba(2,132,199,.1);display:flex;flex-direction:column;justify-content:space-between}
+    .pack.star{border-color:#84CC16;box-shadow:0 12px 28px -10px rgba(132,204,22,.22)}
+    .tag{display:inline-block;font-size:.68rem;font-weight:900;padding:4px 10px;border-radius:999px;background:#F0F9FF;color:#0284C7;margin-bottom:8px;width:fit-content}
+    .pack.star .tag{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A}
+    .pack h3{font-size:1.08rem;font-weight:900;margin-bottom:4px}
+    .pack p{font-size:.84rem;color:#475569;margin-bottom:12px}
+    .specs{font-size:.76rem;font-weight:700;color:#0F172A;background:#F8FAFC;padding:8px 11px;border-radius:12px;margin-bottom:12px}
+    .btn-pack{display:block;text-align:center;background:linear-gradient(135deg,#0284C7,#00D2FF);color:#fff;font-weight:800;font-size:.84rem;padding:11px;border-radius:14px}
+    .pack.star .btn-pack{background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:28px}
+    .step{background:#fff;border-radius:20px;padding:16px;border:1px solid #E2E8F0;font-size:.85rem}
+    .step strong{display:block;font-size:.95rem;margin-bottom:3px;color:#0284C7}
+    .app-box{background:linear-gradient(135deg,#0284C7,#00D2FF);border-radius:26px;padding:24px 20px;color:#fff;margin-bottom:24px}
+    .app-box h2{font-size:1.4rem;font-weight:900;margin-bottom:6px}
+    .app-box p{font-size:.86rem;opacity:.94;margin-bottom:14px}
+    .float-wa{position:fixed;right:16px;bottom:16px;z-index:30;background:linear-gradient(135deg,#84CC16,#A3E635);color:#0F172A;font-weight:900;font-size:.84rem;padding:13px 18px;border-radius:999px;box-shadow:0 10px 25px rgba(15,23,42,.22)}
+    .footer{text-align:center;font-size:.75rem;color:#64748B;padding:16px}
+    .footer a{color:#0284C7;font-weight:700}
   </style>
 </head>
 <body>
   <header class="nav">
     <a href="#" class="logo"><div class="logo-box">I</div>Invict<span style="color:#0284C7">@</span></a>
-    <a href="https://wa.me." target="_blank" class="pill-lime">WhatsApp</a>
+    <a href="https://wa.me." target="_blank" class="pill-lime">Pedir Precios</a>
   </header>
 
   <main class="wrap">
-    <div class="badge">● CIENCIA APLICADA · NUTRICIÓN REAL · AMBA</div>
-    <h1>No improvises.<br>Entrená y comé con <span class="blue-txt">precisión científica.</span></h1>
-    <p class="sub">Cálculo metabólico dinámico (Día de Entreno vs. Descanso), <strong>Atlas Biomecánico 360°</strong> con +188 ejercicios y viandas semanales 100% libres de ultraprocesados.</p>
+    <div class="urgency">🔥 PRODUCCIÓN SEMANAL FRESCA · CUPOS LIMITADOS EN AMBA</div>
+    <h1>Resolvé toda tu semana con <span class="blue-txt">12 viandas reales</span> calibradas a tu objetivo.</h1>
+    <p class="sub">Dejá de perder horas cocinando o arruinando tu físico con delivery ultraprocesado. Comida casera de alta densidad nutricional, lista en 3 minutos y diseñada por especialistas.</p>
 
-    <div class="btns">
-      <a href="https://wa.me." target="_blank" class="btn-blue">📱 Probar App / Acceso Android</a>
-      <a href="https://wa.me." target="_blank" class="btn-white">🥗 Encargar Viandas Semanales</a>
+    <a href="https://wa.me." target="_blank" class="cta-main">🥗 Encargar mi Pack Semanal por WhatsApp</a>
+    <div class="micro-proof">
+      <span>✓ ≥25g a 45g Proteína por plato</span>
+      <span>✓ 0% Ultraprocesados (Criterio OMS)</span>
+      <span>✓ Envíos Bernal Oeste y Zona Sur</span>
     </div>
 
-    <div class="grid">
-      <div class="card">
-        <div class="ico">🧬</div>
-        <h3>Metabolismo Dinámico</h3>
-        <p>Fórmulas Mifflin-St Jeor / Cunningham + gasto real por METs. Ajusta calorías y macros automáticamente entre días de carga y recuperación.</p>
+    <h2 class="sec-title">Elegí tu Pack de 12 Viandas</h2>
+    <p class="sec-sub">Tocá tu objetivo para consultar menú de la semana y precio actualizado en ARS $:</p>
+
+    <div class="packs">
+      <div class="pack star">
+        <div>
+          <span class="tag">★ MÁS ELEGIDO · BAJAR GRASA SIN HAMBRE</span>
+          <h3>Pack Déficit Flexible</h3>
+          <p>El equilibrio ideal para perder tejido adiposo sosteniendo energía, saciedad y sabor real toda la semana.</p>
+          <div class="specs">12 viandas · Alta saciedad · Proteína magra + vegetales</div>
+        </div>
+        <a href="https://wa.me." target="_blank" class="btn-pack">Consultar Pack Déficit Flexible →</a>
       </div>
-      <div class="card">
-        <div class="ico">🎯</div>
-        <h3>Atlas Biomecánico +188</h3>
-        <p>Ejecución técnica por disciplina o segmento muscular, selector masculino/femenino, test de fatiga diaria (Hooper) y autorregulación RIR.</p>
+
+      <div class="pack">
+        <div>
+          <span class="tag">DEFINICIÓN ACELERADA</span>
+          <h3>Pack Déficit Estricto</h3>
+          <p>Control calórico milimétrico para etapas de corte o puesta a punto sin perder masa muscular.</p>
+          <div class="specs">12 viandas · Máxima densidad proteica · Bajo en grasas</div>
+        </div>
+        <a href="https://wa.me." target="_blank" class="btn-pack">Consultar Pack Déficit Estricto →</a>
       </div>
-      <div class="card">
-        <div class="ico lime">🥗</div>
-        <h3>Viandas AMBA · Bernal Oeste</h3>
-        <p>5 packs calibrados (Déficit Estricto, Flexible, Mantenimiento, Hipertrofia y Rendimiento). 12 viandas semanales con ≥25g de proteína real.</p>
+
+      <div class="pack">
+        <div>
+          <span class="tag">GANANCIA MUSCULAR LIMPIA</span>
+          <h3>Pack Hipertrofia</h3>
+          <p>Superávit energético limpio con carbohidratos complejos y proteína completa para construir músculo.</p>
+          <div class="specs">12 viandas · Porciones abundantes · ≥35g Proteína/plato</div>
+        </div>
+        <a href="https://wa.me." target="_blank" class="btn-pack">Consultar Pack Hipertrofia →</a>
+      </div>
+
+      <div class="pack">
+        <div>
+          <span class="tag">SALUD Y RECOMPOSICIÓN</span>
+          <h3>Pack Mantenimiento</h3>
+          <p>Nutrición balanceada para rendir al 100% en tu trabajo y entrenamiento sin cocinar todos los días.</p>
+          <div class="specs">12 viandas · Macros equilibrados · Cocina natural</div>
+        </div>
+        <a href="https://wa.me." target="_blank" class="btn-pack">Consultar Pack Mantenimiento →</a>
+      </div>
+
+      <div class="pack">
+        <div>
+          <span class="tag">ALTO GASTO ENERGÉTICO</span>
+          <h3>Pack Rendimiento</h3>
+          <p>Carga glucogénica estratégica para deportistas de combate, resistencia o doble turno.</p>
+          <div class="specs">12 viandas · Alta carga energética · Recuperación rápida</div>
+        </div>
+        <a href="https://wa.me." target="_blank" class="btn-pack">Consultar Pack Rendimiento →</a>
       </div>
     </div>
 
-    <div class="banner">
-      <h2>Empezá hoy mismo con Invict@</h2>
-      <p>Accedé directo a la aplicación, reservá tu pack semanal de viandas en Zona Sur / AMBA o agendá tu entrevista de 15 min con un Coach.</p>
-      <a href="https://wa.me@." target="_blank" class="pill-lime" style="display:inline-block;padding:14px 24px;border-radius:16px">🚀 Hablar por WhatsApp Ahora</a>
+    <h2 class="sec-title">¿Cómo funciona?</h2>
+    <p class="sec-sub">Simple, fresco y sin suscripciones forzadas:</p>
+    <div class="steps">
+      <div class="step"><strong>1. Elegís tu Pack</strong>Si no sabés cuál te toca, te lo calculamos gratis en 2 minutos según tu peso y objetivo.</div>
+      <div class="step"><strong>2. Cocinamos a pedido</strong>Elaboración artesanal sin conservantes ni ultraprocesados en Bernal Oeste.</div>
+      <div class="step"><strong>3. Recibís y resolvés</strong>Guardás en freezer/heladera y tenés tus 12 comidas listas para toda la semana.</div>
+    </div>
+
+    <div class="app-box">
+      <h2>¿No sabés qué pack elegir? Calculalo con nuestra App</h2>
+      <p>Con la plataforma <strong>Invict@</strong> obtenés tu cálculo calórico exacto, +116 recetas saludables y acceso al Atlas Biomecánico 360° y Coaching 1:1.</p>
+      <a href="https://wa.me." target="_blank" class="pill-lime" style="display:inline-block;padding:12px 20px">📲 Quiero mi cálculo + Info App</a>
     </div>
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Invict@ · Bernal Oeste, Buenos Aires, Argentina.</p>
-    <p style="margin-top:8px">
-      <a href="/privacidad.html">Política de Privacidad y Salud</a> ·
-      <a href="/privacidad.html#eliminacion-datos">Eliminación de Cuenta</a>
-    </p>
-  </footer>
-</body>
-</html>
